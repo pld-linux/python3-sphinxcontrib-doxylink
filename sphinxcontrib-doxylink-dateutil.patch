@@ -1,0 +1,11 @@
+--- sphinxcontrib_doxylink-1.13.0.orig/pyproject.toml	2026-12-25 13:09:52.072044735 +0100
++++ sphinxcontrib_doxylink-1.13.0/pyproject.toml	2026-12-25 13:09:52.086666666 +0100
+@@ -17,7 +17,7 @@
+ python = "^3.7"
+ Sphinx = ">=1.6"
+ pyparsing = "^3.0.8"
+-python-dateutil = "^2.8.2"
++python-dateutil = ">=2.8.2"
+ 
+ [tool.poetry.dev-dependencies]
+ pytest = "^7.1.2"
